@@ -15,6 +15,8 @@ No API keys, no server, no network requests: it drives the chat tabs you already
 ## Setup
 
 ```powershell
+git clone https://github.com/dipherent1/LazyBoi
+cd LazyBoi
 npm install
 npm run build
 ```
